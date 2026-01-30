@@ -225,6 +225,35 @@ sortABC(17, 95,47)*/
 // const res = isPower(27, 9)
 // console.log(res);
 
+// 14-masala
+// const inverseNumber = function (N) {
+//     let teskari = 0
+//     let digit = 0
+//     while (N > 0) {
+//         digit = N % 10
+//         teskari = teskari * 10 + digit
+//         N = Math.floor(N / 10)
+//     }
+//     return teskari
+// }
+// const res = inverseNumber(12345)
+// console.log(res);
+
+// arrrow
+// const inverseNumber = (N) => {
+//     let teskari = 0
+//     let digit = 0
+
+//     while(N > 0) {
+//         digit = N % 10
+//         teskari = teskari * 10 + digit
+//         N = Math.floor(N / 10)
+//     }
+//     return teskari
+// }
+// const res = inverseNumber(45687)
+// console.log(res);
+
 // 16-masala
 // const factorial = function(N) {
 //     let s = 1
@@ -294,7 +323,7 @@ sortABC(17, 95,47)*/
 //             juftSum += i
 //         }
 //         if (i % 2 !== 0) {
-//             toqSum += i   
+//             toqSum += i
 //         }
 //     }
 //     let res = console.log(juftSum, toqSum);
@@ -303,7 +332,7 @@ sortABC(17, 95,47)*/
 // const res = sumOddEven(10)
 
 
-// arrow 
+// arrow
 // const sumOddEven = (N) => {
 //     let toqSum = 0
 //     let juftSum = 0
@@ -311,11 +340,23 @@ sortABC(17, 95,47)*/
 //         if (i % 2 == 0) {
 //             toqSum += i
 //         }
+
 //         if (i % 2 !== 0) {
-//            juftSum += i 
+//            juftSum += i
 //         }
 //     }
 
 //     let res = console.log(juftSum, toqSum);
 // }
 // sumOddEven(10)
+
+// 21-masala
+// const isLeapYear = function (Y) {
+//     if ((Y % 4 == 0 && Y % 100 !== 0) || Y % 400 == 0) {
+//         return true
+//     } else {
+//         return false
+//     }
+// }
+// const res = isLeapYear(2000)
+// console.log(res);
